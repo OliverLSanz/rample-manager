@@ -74,5 +74,5 @@ Found a bug or have an idea? [Open an issue](https://github.com/OliverLSanz/ramp
 
 ---
 
-Made by [Óliver L. Sanz](https://oliverlsanz.com/). Not affiliated with Squarp. Rample Manager was
-called Rample Preview before version 3.0.
+Made by [Óliver L. Sanz](https://oliverlsanz.com/) and released under the [MIT License](LICENSE). Not
+affiliated with Squarp. Rample Manager was called Rample Preview before version 3.0.
